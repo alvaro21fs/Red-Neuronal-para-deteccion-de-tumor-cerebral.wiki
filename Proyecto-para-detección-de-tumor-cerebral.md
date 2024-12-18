@@ -288,6 +288,9 @@ for class_name in class_names:
       Sensitivity (Recall): 0.99
       Precision: 0.98
 
+A continuación se muestra la matriz de confusión:
+![image](https://github.com/user-attachments/assets/190b8431-d21c-4414-abbf-e90971a03fb6)
+
 
 ## Segunda red neuronal propuesta
 Para esta red, se ha utilizado Transfer Learning donde se ha utilizado la red residual ResNet50. En ella hemos dejado todas las capas congeladas y hemos añadidos varias capas fully-connected al final para que la salida sea una clasificación entre las cuatro clases citadas.
