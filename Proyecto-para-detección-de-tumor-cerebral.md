@@ -533,6 +533,10 @@ torch.load('resnet50_brain_tumor_1.pth')
 
 Se puede observar que los resultados con esta red, tras realizar más epochs de entrenamiento, no superan a la propuesta, sin embargo, el tiempo de ejecución por epoch de esta último si es muy inferior al de la primera como se había comentado.
 
+A continuación, se muestra la matriz de confusión:
+![image](https://github.com/user-attachments/assets/248593ba-78d1-4186-916b-e51119366c12)
+
+
 <footer>
 
 <!--
